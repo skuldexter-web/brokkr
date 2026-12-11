@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brokkr"
+version = "1.0.0"
+description = "SK7LD Brokkr - Kali Linux desktop companion with the BlackArch arsenal built in"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "SK7LD" }]
+requires-python = ">=3.10"
+dependencies = []   # stdlib only; the GUI uses Kali's python3-gi (GTK 3)
+classifiers = [
+  "Environment :: X11 Applications :: GTK",
+  "Intended Audience :: Information Technology",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/skuldexter-web/brokkr"
+
+[project.scripts]
+brokkr = "brokkr.cli:main"
+
+[tool.setuptools]
+packages = ["brokkr", "brokkr.ai", "brokkr.gui"]
+
+[tool.setuptools.package-data]
+brokkr = ["data/*.json"]

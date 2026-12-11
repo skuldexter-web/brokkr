@@ -1,0 +1,21 @@
+proxybroker2|663.bbf753d|Proxy [Finder | Checker | Server]. HTTP(S) & SOCKS.| blackarch-proxy |https://github.com/bluet/proxybroker2
+airgeddon|v12.02.r0.g700ad7d|Multi-use bash script for Linux systems to audit wireless networks.| blackarch-wireless |https://github.com/v1s1t0r1sh3r3/airgeddon
+apt2|v1.0.20180315.r12.g8075cdc|Automated penetration toolkit.| blackarch-automation |https://github.com/MooseDojo/apt2
+dump1090|386.bff92c4|A simple Mode S decoder for RTLSDR devices.| blackarch-networking |https://github.com/MalcolmRobb/dump1090
+rtlamr|197.03369d1|An rtl-sdr receiver for smart meters operating in the 900MHz ISM band.| blackarch-radio |https://github.com/bemasher/rtlamr/
+zsteg|v0.2.14.r0.gb75b578|Detect stegano-hidden data in PNG and BMP.| blackarch-stego |https://github.com/zedxff/zsteg
+blackarch-officials|20260910|Meta package for installing official security tools from the Arch Linux repository.| |https://www.blackarch.org/
+didier-stevens-suite|448.7d625d0|Didier Stevens Suite.| |https://github.com/DidierStevens/DidierStevensSuite
+proxybroker2|663.bbf753d|Proxy [Finder | Checker | Server]. HTTP(S) & SOCKS.| blackarch-proxy |https://github.com/bluet/proxybroker2
+python-search-engine-parser|0.6.8|Scrapes search engine pages for query titles, descriptions and links.| |https://pypi.org/project/search-engine-parser/#files
+argus|3.0.8.2|Network monitoring tool with flow control.| blackarch-networking |http://qosient.com/argus/
+argus-clients|3.0.8.3|Network monitoring client for Argus.| blackarch-networking |http://qosient.com/argus/
+arjun|2.2.7.r5.gd1fb995|HTTP parameter discovery suite.| blackarch-scanner |https://github.com/s0md3v/Arjun
+armitage|150813|A graphical cyber attack management tool for Metasploit.| blackarch-exploitation |http://www.fastandeasyhacking.com/
+armor|5.bae27a6|A simple Bash script designed to create encrypted macOS payloads capable of evading antivirus scanners.| blackarch-exploitation |https://github.com/tokyoneon/Armor
+armscgen|98.c51b7d6|ARM Shellcode Generator (Mostly Thumb Mode).| blackarch-exploitation |https://github.com/alexpark07/ARMSCGen
+arpalert|2.0.12|Monitor ARP changes in ethernet networks.| blackarch-networking |http://www.arpalert.org/
+arping-th|2.25|ARP Ping from Thomas Habets (aka Debian arping).| blackarch-networking |https://github.com/ThomasHabets/arping
+arpoison|0.7|The UNIX arp cache update utility.| blackarch-exploitation |http://www.arpoison.net/
+arpon|3.1|A host-based solution to secure the ARP protocol and prevent MITM attacks via ARP spoofing or cache poisoning.| blackarch-defensive |https://arpon.sourceforge.net/
+arpspoof-smikims|31.ef5f0b1|Performs an ARP spoofing attack using the Linux kernel's raw sockets.| blackarch-spoof |https://github.com/smikims/arpspoof

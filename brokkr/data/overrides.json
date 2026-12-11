@@ -1,0 +1,27 @@
+{
+  "_comment": "Per-tool corrections layered over the BlackArch index: Kali apt names, binaries to look for, GUI/interactive flags. 'bins': [] disables PATH-based detection for names that collide with unrelated system binaries.",
+  "tools": {
+    "burpsuite": {"apt": ["burpsuite"], "bins": ["burpsuite"], "gui": true, "url": "https://portswigger.net/burp/communitydownload", "desc": "Integrated platform for attacking web applications (Community Edition)"},
+    "jshell": {"bins": []},
+    "netdiscover": {"apt": ["netdiscover"], "bins": ["netdiscover"], "interactive": true},
+    "airgeddon": {"apt": ["airgeddon"], "bins": ["airgeddon"], "interactive": true, "tags": ["wpa", "evil twin", "handshake"]},
+    "fern-wifi-cracker": {"apt": ["fern-wifi-cracker"], "bins": ["fern-wifi-cracker"], "gui": true},
+    "sparrow-wifi": {"apt": ["sparrow-wifi"], "bins": ["sparrow-wifi"], "gui": true, "tags": ["wardriving", "gps", "sdr"]},
+    "gpredict": {"apt": ["gpredict"], "bins": ["gpredict"], "gui": true, "tags": ["satellite", "noaa"]},
+    "sdrangel": {"apt": ["sdrangel"], "bins": ["sdrangel"], "gui": true},
+    "sdrpp": {"apt": ["sdrpp"], "bins": ["sdrpp"], "gui": true},
+    "gr-gsm": {"apt": ["gr-gsm"], "bins": ["grgsm_livemon", "grgsm_scanner"], "tags": ["gsm", "sdr"]},
+    "rfcat": {"apt": ["rfcat"], "bins": ["rfcat"], "interactive": true, "tags": ["yard stick one", "sub-ghz"]},
+    "hostapd-mana": {"apt": ["hostapd-mana"], "bins": ["hostapd-mana"]},
+    "create_ap": {"bins": ["create_ap"]},
+    "killerbee": {"apt": ["killerbee"], "bins": ["zbstumbler", "zbdump"], "tags": ["zigbee", "802.15.4"]},
+    "mousejack": {"tags": ["crazyradio", "nrf24", "hid"]},
+    "gerix-wifi-cracker": {"gui": true},
+    "wifi-pumpkin": {"gui": true, "tags": ["rogue ap", "evil twin"]},
+    "giskismet": {"tags": ["wardriving", "kismet", "gps"]},
+    "wifiscanmap": {"tags": ["wardriving", "gps"]},
+    "rtlamr": {"tags": ["smart meter", "sdr"]},
+    "aptdec": {"tags": ["noaa", "apt", "satellite", "weather"]},
+    "zsteg": {"bins": ["zsteg"]}
+  }
+}

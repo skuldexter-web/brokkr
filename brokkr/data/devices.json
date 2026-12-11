@@ -1,0 +1,38 @@
+{
+  "_comment": "USB hardware the sentinel recognises (vendor:product, lowercase hex). Add your own in ~/.config/brokkr/devices.json using the same format.",
+  "usb": [
+    {"id": "0bda:2838", "name": "RTL2832U SDR dongle", "kind": "sdr", "tools": ["rtl-sdr", "rtl_433", "gqrx", "dump1090", "multimon-ng", "kalibrate-rtl", "gr-gsm", "rtlamr"]},
+    {"id": "0bda:2832", "name": "RTL2832U SDR dongle", "kind": "sdr", "tools": ["rtl-sdr", "rtl_433", "gqrx", "dump1090", "multimon-ng", "kalibrate-rtl"]},
+    {"id": "1d50:6089", "name": "HackRF One", "kind": "sdr", "tools": ["hackrf", "gqrx", "urh", "inspectrum", "gnuradio", "sdrangel"]},
+    {"id": "1d50:60a1", "name": "Airspy", "kind": "sdr", "tools": ["gqrx", "sdrangel", "sdrpp", "gnuradio"]},
+    {"id": "0456:b673", "name": "ADALM-Pluto SDR", "kind": "sdr", "tools": ["gqrx", "sdrangel", "gnuradio", "urh"]},
+    {"id": "1df7:3000", "name": "SDRplay RSP1A", "kind": "sdr", "tools": ["sdrangel", "sdrpp"]},
+    {"id": "1d50:605b", "name": "YARD Stick One (sub-GHz)", "kind": "subghz", "tools": ["rfcat", "rfcrack", "urh"]},
+    {"id": "1d50:6002", "name": "Ubertooth One", "kind": "bluetooth", "tools": ["ubertooth", "btscanner", "spooftooph", "kismet"]},
+    {"id": "1915:7777", "name": "Crazyradio PA (nRF24)", "kind": "hid", "tools": ["mousejack"]},
+    {"id": "03eb:210a", "name": "Atmel RZUSBstick (ZigBee)", "kind": "zigbee", "tools": ["killerbee"]},
+    {"id": "9ac4:4b8f", "name": "Proxmark3", "kind": "rfid", "tools": ["proxmark3"]},
+    {"id": "2d2d:504d", "name": "Proxmark3", "kind": "rfid", "tools": ["proxmark3"]},
+    {"id": "0cf3:9271", "name": "Atheros AR9271 WiFi (Alfa AWUS036NHA / TL-WN722N v1)", "kind": "wifi", "tools": ["aircrack-ng", "kismet", "hcxdumptool", "wifite", "airgeddon"]},
+    {"id": "0bda:8812", "name": "Realtek RTL8812AU WiFi (Alfa AWUS036ACH)", "kind": "wifi", "tools": ["aircrack-ng", "kismet", "hcxdumptool", "wifite", "airgeddon"], "note": "Kali driver: realtek-rtl88xxau-dkms"},
+    {"id": "0e8d:7612", "name": "MediaTek MT7612U WiFi (Alfa AWUS036ACM)", "kind": "wifi", "tools": ["aircrack-ng", "kismet", "hcxdumptool", "wifite", "airgeddon"]},
+    {"id": "148f:3070", "name": "Ralink RT3070 WiFi (Alfa AWUS036NH)", "kind": "wifi", "tools": ["aircrack-ng", "kismet", "hcxdumptool", "wifite"]},
+    {"id": "148f:5370", "name": "Ralink RT5370 WiFi", "kind": "wifi", "tools": ["aircrack-ng", "kismet", "hcxdumptool", "wifite"]},
+    {"id": "1546:01a7", "name": "u-blox 7 GPS", "kind": "gps", "tools": ["gpsd", "kismet", "giskismet"]},
+    {"id": "1546:01a8", "name": "u-blox 8 GPS", "kind": "gps", "tools": ["gpsd", "kismet", "giskismet"]},
+    {"id": "067b:2303", "name": "PL2303 USB-serial (GPS puck?)", "kind": "gps", "tools": ["gpsd"]},
+    {"id": "05ac:12a8", "name": "Apple iPhone", "kind": "iphone", "tools": ["libimobiledevice", "ifuse"]},
+    {"id": "05ac:12ab", "name": "Apple iPad", "kind": "iphone", "tools": ["libimobiledevice", "ifuse"]}
+  ],
+  "kinds": {
+    "wifi": "Monitor-mode capable WiFi - ready for wardriving or handshake capture.",
+    "sdr": "Software-defined radio - time to listen to the spectrum.",
+    "subghz": "Sub-GHz transceiver - remotes, sensors, garage doors (your own!).",
+    "bluetooth": "Bluetooth sniffing hardware.",
+    "hid": "nRF24 radio - wireless keyboard/mouse research.",
+    "zigbee": "802.15.4 / ZigBee hardware.",
+    "rfid": "RFID / NFC research hardware.",
+    "gps": "GPS receiver - pair it with Kismet for wardriving.",
+    "iphone": "An Apple device on USB."
+  }
+}

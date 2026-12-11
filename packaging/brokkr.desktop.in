@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Brokkr
+GenericName=Pentest arsenal companion
+Comment=SK7LD desktop companion with the BlackArch arsenal - authorised testing only
+Exec=@EXEC@
+Icon=@ICON@
+Terminal=false
+Categories=Utility;Security;System;
+Keywords=pentest;blackarch;kali;security;sdr;wifi;arsenal;ollama;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
